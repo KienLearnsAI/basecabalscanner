@@ -1,0 +1,17 @@
+{
+  "name": "base-pump-scanner",
+  "version": "1.0.0",
+  "description": "Base chain token pump scanner with Telegram alerts",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
